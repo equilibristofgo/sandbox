@@ -1,0 +1,10 @@
+{
+  "editor.fontSize": 18,
+  "editor.lineHeight": 26,
+  "terminal.integrated.fontSize": 18,
+  "terminal.integrated.lineHeight": 1.25,
+  "editor.minimap.enabled": false,
+  "workbench.startupEditor": "none",
+  "workbench.editor.enablePreview": false
+}
+
